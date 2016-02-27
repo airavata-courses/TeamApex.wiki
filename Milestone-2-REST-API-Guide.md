@@ -14,9 +14,33 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 ## REST APIs:
 
 #### Submit Job
+* **URL:**
+* **HTTP Method:**
+* **Request Content-type:**
+* **Request Format:**
+* **Response Content Type:**
+* **Response Format:**
 
 #### Monitor Job
+* **URL:**
+* **HTTP Method:**
+* **Request Content-type:**
+* **Request Format:**
+* **Response Content Type:**
+* **Response Format:**
 
 #### Get Job Status
+* **URL:**
+* **HTTP Method:**
+* **Request Content-type:**
+* **Request Format:**
+* **Response Content Type:**
+* **Response Format:**
 
 #### Cancel Job
+* **URL:**
+* **HTTP Method:**
+* **Request Content-type:**
+* **Request Format:**
+* **Response Content Type:**
+* **Response Format:**
