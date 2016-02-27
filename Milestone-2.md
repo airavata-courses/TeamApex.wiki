@@ -5,7 +5,7 @@ _Team Members:_
 * _Erika Dsouza_
 
 ## Instructions Manual
-The application has been programmed to submit jobs on any remote machine (eg: Karst), and monitor them. Below you will find a complete step-by-step guide to install the application and to get up and running.
+The application has been programmed to submit jobs on any remote cluster (eg: Karst), and monitor them. It has been further extended with REST APIs to basic job submission and monitoring operations on remote cluster. Below you will find a complete step-by-step guide to install the application and to get up and running.
 
 ### Prerequisites
 * Oracle J2SE 1.7
@@ -58,5 +58,29 @@ __Step 3:__ Run the _maven_ build
 	```cmd
 	$ mvn -e clean install
 	```
+  Maven log should report a build success for all the component projects:
+
+        [INFO] Reactor Summary:
+        [INFO] 
+        [INFO] ScienceGatewayApex ................................. SUCCESS [  7.855 s]
+        [INFO] SGA_Apex_REST_API_WAR .............................. SUCCESS [  2.528 s]
+        [INFO] ScienceGatewayApexClient ........................... SUCCESS [  1.389 s]
+        [INFO] SGA_Build .......................................... SUCCESS [  0.017 s]
+        [INFO] ------------------------------------------------------------------------
+        [INFO] BUILD SUCCESS
+        [INFO] ------------------------------------------------------------------------
+
+* Next change directory to SGA_Apex_REST_API_WAR project's directory and host the application on the jetty server:
+
+	```cmd
+	$ mvn jetty:run
+        ...
+        ...
+        [INFO] Started ServerConnector@1256261b{HTTP/1.1}{0.0.0.0:8080}
+        [INFO] Started @6188ms
+        [INFO] Started Jetty Server
+        [INFO] Starting scanner at interval of 10 seconds.
+	```
+  The application is now hosted and the REST APIs are ready to be consumed. 
 
 
