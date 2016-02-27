@@ -51,6 +51,21 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 * **Response Content Type:** application/json OR application/xml
 * **Response Format:**
 
+  XML:
+
+  ```cmd
+    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+    <submitJobResponse>
+      <jobId>[job_id]</jobId>
+      <status>Submitted</status>
+    </submitJobResponse>
+  ```
+
+  JSON:
+
+  
+
+
 #### Monitor Job
 * **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<job_id\>/monitor
 * **HTTP Method:** GET
