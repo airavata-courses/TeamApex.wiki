@@ -66,11 +66,11 @@ This guide provides the details about the REST APIs provided by the Web Applicat
   XML:
 
   ```cmd
-    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    <submitJobResponse>
-      <jobId>[job_id]</jobId>
-      <status>Submitted</status>
-    </submitJobResponse>
+  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  <submitJobResponse>
+    <jobId>[job_id]</jobId>
+    <status>Submitted</status>
+  </submitJobResponse>
   ```
 
 #### Monitor Job
@@ -82,31 +82,22 @@ This guide provides the details about the REST APIs provided by the Web Applicat
   JSON:
 
   ```cmd
-  
-  
-
-    {
-        "simpleAPIResponse":
-        {
-            "message": "Submitted request to monitor job [<job_id>]. You should now receive emails providing you more information about the status of your submitted job.",
-            "status": 202
-        }
-    }
+  {
+      "simpleAPIResponse":
+      {
+          "message": "Submitted request to monitor job [<job_id>]. You should now receive emails providing you more information about the status of your submitted job.",
+          "status": 202
+      }
+  }
   ```
   XML:
 
   ```cmd
-
-  
-
-    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    <simpleAPIResponse>
-      <status>202</status>
-      <message>Submitted request to monitor job [<job_id>]. You should now receive emails providing you more information about the status of your submitted job.</message>
-    </simpleAPIResponse>
-
-
-
+  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  <simpleAPIResponse>
+    <status>202</status>
+    <message>Submitted request to monitor job [<job_id>]. You should now receive emails providing you more information about the status of your submitted job.</message>
+  </simpleAPIResponse>
   ```
 
 #### Get Job Status
@@ -118,47 +109,40 @@ This guide provides the details about the REST APIs provided by the Web Applicat
   JSON:
 
   ```cmd
-  
-
-    {
-        "jobResponse":
-        {
-            "queue": "serial",
-            "requiredMemory": "--",
-            "numProcessors": 12,
-            "jobId": "<job_id>",
-            "status": "Queued",
-            "numNodes": 2,
-            "requiredTime": "00:30:00",
-            "userName": "<user>",
-            "jobName": "<job name>",
-            "elapsedTime": "--"
-        }
-    }
-
-
+  {
+      "jobResponse":
+      {
+          "queue": "serial",
+          "requiredMemory": "--",
+          "numProcessors": 12,
+          "jobId": "<job_id>",
+          "status": "Queued",
+          "numNodes": 2,
+          "requiredTime": "00:30:00",
+          "userName": "<user>",
+          "jobName": "<job name>",
+          "elapsedTime": "--"
+      }
+  }
 
   ```
 
   XML:
 
   ```cmd
-  
-  
-
-    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    <jobResponse>
-      <jobId>[job_id]</jobId>
-      <jobName>[job name]</jobName>
-      <userName>[user]</userName>
-      <status>Completed</status>
-      <requiredTime>00:00:30</requiredTime>
-      <elapsedTime>--</elapsedTime>
-      <queue>serial</queue>
-      <numNodes>2</numNodes>
-      <numProcessors>12</numProcessors>
-      <requiredMemory>--</requiredMemory>
-    </jobResponse>
+  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  <jobResponse>
+    <jobId>[job_id]</jobId>
+    <jobName>[job name]</jobName>
+    <userName>[user]</userName>
+    <status>Completed</status>
+    <requiredTime>00:00:30</requiredTime>
+    <elapsedTime>--</elapsedTime>
+    <queue>serial</queue>
+    <numNodes>2</numNodes>
+    <numProcessors>12</numProcessors>
+    <requiredMemory>--</requiredMemory>
+  </jobResponse>
 
   ```
 
@@ -171,28 +155,22 @@ This guide provides the details about the REST APIs provided by the Web Applicat
   JSON:
 
   ```cmd
-
-    {
-        "simpleAPIResponse":
-        {
-            "message": "Submitted request to delete job [1245536.m2].",
-            "status": 202
-        }
-    }
+  {
+      "simpleAPIResponse":
+      {
+          "message": "Submitted request to delete job [1245536.m2].",
+          "status": 202
+      }
+  }
 
   ```
   XML:
 
   ```cmd
-  
-
-    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    <simpleAPIResponse>
-      <status>202</status>
-      <message>Submitted request to delete job [1245536.m2].</message>
-    </simpleAPIResponse>
-
-
-  
+  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  <simpleAPIResponse>
+    <status>202</status>
+    <message>Submitted request to delete job [1245536.m2].</message>
+  </simpleAPIResponse>  
   ```
   
