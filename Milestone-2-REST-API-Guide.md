@@ -14,19 +14,17 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 ## REST APIs:
 
 #### Submit Job
-* **URL:**
-* **HTTP Method:**
-* **Request Content-type:**
+* **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/submit
+* **HTTP Method:** POST
+* **Request Content-type:** application/json OR application/xml
 * **Request Format:**
-* **Response Content Type:**
+* **Response Content Type:** application/json OR application/xml
 * **Response Format:**
 
 #### Monitor Job
-* **URL:**
-* **HTTP Method:**
-* **Request Content-type:**
-* **Request Format:**
-* **Response Content Type:**
+* **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<job_id\>/monitor
+* **HTTP Method:** GET
+* **Response Content Type:** application/json OR application/xml
 * **Response Format:**
 
 #### Get Job Status
