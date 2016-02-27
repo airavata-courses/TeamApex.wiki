@@ -33,6 +33,21 @@ This guide provides the details about the REST APIs provided by the Web Applicat
     }
   }
   ```
+
+  XML:
+
+  ```cmd
+ 
+  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  <submitJobRequest>
+      <numProcessors>[number of processors]</numProcessors>
+      <emailId>[email id for notification: user@domain.xxx]</emailId>
+      <numNodes>[number of nodes]</numNodes>
+      <wallTime>[wall time for the job]</wallTime>
+      <jobName>[job name e.g. user01]</jobName>
+  </submitJobRequest>
+  ```
+ 
 * **Response Content Type:** application/json OR application/xml
 * **Response Format:**
 
