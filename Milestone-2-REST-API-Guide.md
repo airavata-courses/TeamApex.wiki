@@ -115,6 +115,53 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 * **Response Content Type:** application/json OR application/xml
 * **Response Format:**
 
+  JSON:
+
+  ```cmd
+  
+
+    {
+        "jobResponse":
+        {
+            "queue": "serial",
+            "requiredMemory": "--",
+            "numProcessors": 12,
+            "jobId": "<job_id>",
+            "status": "Queued",
+            "numNodes": 2,
+            "requiredTime": "00:30:00",
+            "userName": "<user>",
+            "jobName": "<job name>",
+            "elapsedTime": "--"
+        }
+    }
+
+
+
+  ```
+
+  XML:
+
+  ```cmd
+  
+  
+
+    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+    <jobResponse>
+      <jobId>[job_id]</jobId>
+      <jobName>[job name]</jobName>
+      <userName>[user]</userName>
+      <status>Completed</status>
+      <requiredTime>00:00:30</requiredTime>
+      <elapsedTime>--</elapsedTime>
+      <queue>serial</queue>
+      <numNodes>2</numNodes>
+      <numProcessors>12</numProcessors>
+      <requiredMemory>--</requiredMemory>
+    </jobResponse>
+
+  ```
+
 #### Cancel Job
 * **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<job_id\>
 * **HTTP Method:** DELETE
