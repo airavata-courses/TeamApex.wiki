@@ -11,6 +11,10 @@ The application has been programmed to submit jobs on any remote cluster (eg: Ka
 * Oracle J2SE 1.7
 * Apache Maven 3.3.9
 
+## Tools used
+* Apache Wink for REST.
+* JAXB for Request/ Response marshalling.
+
 ### Installation Method: Installing from Source
 
 __Step 1:__ Clone the repository from GitHub
