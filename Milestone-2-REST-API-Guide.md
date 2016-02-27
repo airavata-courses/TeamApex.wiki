@@ -48,7 +48,7 @@ This guide provides the details about the REST APIs provided by the Web Applicat
   </submitJobRequest>
   ```
  
-* **Response Content Type:** application/json OR application/xml
+* **Response Content Type (Accept Header):** application/json OR application/xml
 * **Response Format:**
 
   JSON:
@@ -76,7 +76,7 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 #### Monitor Job
 * **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<job_id\>/monitor
 * **HTTP Method:** GET
-* **Response Content Type:** application/json OR application/xml
+* **Response Content Type (Accept Header):** application/json OR application/xml
 * **Response Format:**
 
   JSON:
@@ -103,7 +103,7 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 #### Get Job Status
 * **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<job_id\>/status
 * **HTTP Method:** GET
-* **Response Content Type:** application/json OR application/xml
+* **Response Content Type (Accept Header):** application/json OR application/xml
 * **Response Format:**
 
   JSON:
@@ -149,7 +149,7 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 #### Cancel Job
 * **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<job_id\>
 * **HTTP Method:** DELETE
-* **Response Content Type:** application/json OR application/xml
+* **Response Content Type (Accept Header):** application/json OR application/xml
 * **Response Format:**
 
   JSON:
