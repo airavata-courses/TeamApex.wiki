@@ -44,8 +44,6 @@ __Step 2:__ Update the properties file
 	
 	* destFileEmail - Path on the __REMOTE__ (Karst) machine, where script will be copied.
 	* destFileEmailProp - Path on the __REMOTE__ (Karst) machine, where script will be copied.
-	
-	* tempJobScript - Path on the __LOCAL__ machine, where the script will be created.
 	* destJobScript - Path on the __REMOTE__ machine, where the script will be copied.
 
 * Navigate to _src/main/resources/scripts/karst_ directory and update the _sendemail.properties_ file with following details:
