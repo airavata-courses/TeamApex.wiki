@@ -79,6 +79,36 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 * **Response Content Type:** application/json OR application/xml
 * **Response Format:**
 
+  JSON:
+
+  ```cmd
+  
+  
+
+    {
+        "simpleAPIResponse":
+        {
+            "message": "Submitted request to monitor job [1245507.m2]. You should now receive emails providing you more information about the status of your submitted job.",
+            "status": 202
+        }
+    }
+  ```
+  XML:
+
+  ```cmd
+
+  
+
+    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+    <simpleAPIResponse>
+      <status>202</status>
+      <message>Submitted request to monitor job [1245507.m2]. You should now receive emails providing you more information about the status of your submitted job.</message>
+    </simpleAPIResponse>
+
+
+
+  ```
+
 #### Get Job Status
 * **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<job_id\>/status
 * **HTTP Method:** GET
