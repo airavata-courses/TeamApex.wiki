@@ -18,6 +18,21 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 * **HTTP Method:** POST
 * **Request Content-type:** application/json OR application/xml
 * **Request Format:**
+  
+  JSON:
+  
+  ```cmd
+  {
+    "submitJobRequest":
+    {
+      "numProcessors": <number of processors>,
+      "emailId": "<email id for notification: user@domain.xxx>",
+      "numNodes": <number of nodes>,
+      "wallTime": "<wall time for the job>",
+      "jobName": "<job name e.g. user01>"
+    }
+  }
+  ```
 * **Response Content Type:** application/json OR application/xml
 * **Response Format:**
 
