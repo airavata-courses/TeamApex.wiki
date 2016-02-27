@@ -167,3 +167,32 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 * **HTTP Method:** DELETE
 * **Response Content Type:** application/json OR application/xml
 * **Response Format:**
+
+  JSON:
+
+  ```cmd
+
+    {
+        "simpleAPIResponse":
+        {
+            "message": "Submitted request to delete job [1245536.m2].",
+            "status": 202
+        }
+    }
+
+  ```
+  XML:
+
+  ```cmd
+  
+
+    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+    <simpleAPIResponse>
+      <status>202</status>
+      <message>Submitted request to delete job [1245536.m2].</message>
+    </simpleAPIResponse>
+
+
+  
+  ```
+  
