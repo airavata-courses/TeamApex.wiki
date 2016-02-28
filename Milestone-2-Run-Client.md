@@ -14,20 +14,6 @@ A command line client has been developed to consume REST APIs provided by the We
 
 ## How to run client
 * Navigate to the client project directory SGA_Apex_Client.
-* Build the project if not already, using maven:
-
-```cmd
-mvn -e clean install
-...
-...
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time: 6.653 s
-[INFO] Finished at: 2016-02-27T00:21:52-05:00
-[INFO] Final Memory: 18M/171M
-[INFO] ------------------------------------------------------------------------
-```
 * In the target directory of the client project, find the executable ScienceGatewayApexClient-0.1.0.jar. Now execute this jar with the following command:
 
 ```cmd
