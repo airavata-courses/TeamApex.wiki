@@ -41,10 +41,6 @@ __Step 2:__ Update the properties file
 	* loginKey - Path to private key file on local machine.
 	* knownHosts - Path to known_hosts file on local machine.
 	* passPhrase - Passphrase for private key file.
-	
-	* destFileEmail - Path on the __REMOTE__ (Karst) machine, where script will be copied.
-	* destFileEmailProp - Path on the __REMOTE__ (Karst) machine, where script will be copied.
-	* destJobScript - Path on the __REMOTE__ machine, where the script will be copied.
 
 * Navigate to _src/main/resources/scripts/karst_ directory and update the _sendemail.properties_ file with following details:
 	
