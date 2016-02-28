@@ -177,4 +177,4 @@ This guide provides the details about the REST APIs provided by the Web Applicat
 #### Get Job Output file
 * **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<jobName\>/output
 * **HTTP Method:** GET
-* **Response:** File Contents 
+* **Response:** File Contents (File gets downloaded on the client machine).
