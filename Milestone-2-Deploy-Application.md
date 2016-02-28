@@ -44,7 +44,6 @@ __Step 2:__ Update the properties file
 
 * Navigate to _src/main/resources/scripts/karst_ directory and update the _sendemail.properties_ file with following details:
 	
-	* mailfrom - (Optional) - Email id of sender
 	* mailto - (Required) - Email id where notifications would be sent (__Note:__ Currently supports IU email ID only).
 	
 __Step 3:__ Run the _maven_ build
