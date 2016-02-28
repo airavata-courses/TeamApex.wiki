@@ -173,4 +173,8 @@ This guide provides the details about the REST APIs provided by the Web Applicat
     <message>Submitted request to delete job [1245536.m2].</message>
   </simpleAPIResponse>  
   ```
-  
+
+#### Get Job Output file
+* **URL:** http://\<host\>:8080/SGA_Apex/sga/rest/job/\<jobName\>/output
+* **HTTP Method:** GET
+* **Response:** File Contents 
