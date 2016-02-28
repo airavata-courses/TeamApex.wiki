@@ -26,7 +26,8 @@ Please enter your choice:
  2 - Monitor job 
  3 - Cancel job 
  4 - Get job status
- 5 - exit
+ 5 - Get job output file 
+ 6 - exit
 ```
 * Submit a job:
 
@@ -36,7 +37,8 @@ Please enter your choice:
  2 - Monitor job 
  3 - Cancel job 
  4 - Get job status
- 5 - exit
+ 5 - Get job output file 
+ 6 - exit
 
 1
 Please enter the number of processors.
@@ -62,7 +64,8 @@ Please enter your choice:
  2 - Monitor job 
  3 - Cancel job 
  4 - Get job status
- 5 - exit
+ 5 - Get job output file 
+ 6 - exit
 
 2
 Please enter the job id
@@ -82,7 +85,8 @@ Please enter your choice:
  2 - Monitor job 
  3 - Cancel job 
  4 - Get job status
- 5 - exit
+ 5 - Get job output file 
+ 6 - exit
 
 4
 Please enter the job id
@@ -108,7 +112,8 @@ Please enter your choice:
  2 - Monitor job 
  3 - Cancel job 
  4 - Get job status
- 5 - exit
+ 5 - Get job output file 
+ 6 - exit
 
 3
 Please enter the job id
@@ -119,6 +124,28 @@ Status code 200
   "status": 202
 }}
 ```
+* Download output file
+
+```cmd
+Please enter your choice: 
+ 1 - Submit job 
+ 2 - Monitor job 
+ 3 - Cancel job 
+ 4 - Get job status 
+ 5 - Get job output file 
+ 6 - exit
+
+5
+Please enter the job name
+mawagle05
+
+Status code 200
+Hello World!
+Running on Karst
+Hello World!
+Running on Karst
+```
+
 * Exit client:
 ```cmd
 Please enter your choice: 
@@ -126,7 +153,8 @@ Please enter your choice:
  2 - Monitor job 
  3 - Cancel job 
  4 - Get job status
- 5 - exit
+ 5 - Get job output file 
+ 6 - exit
 
-5
+6
 ```
