@@ -20,7 +20,7 @@ The application has been programmed to submit jobs on any remote cluster (eg: Ka
 __Step 1:__ Clone the repository from GitHub
 
 ```cmd
-$ git clone https://github.com/airavata-courses/TeamApex.git -b milestone-1
+$ git clone https://github.com/airavata-courses/TeamApex.git -b milestone-2
 
 $ cd Science_Gateway_Apex
 ```
