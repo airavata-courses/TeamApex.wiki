@@ -78,6 +78,10 @@ __Step 3:__ Run the _maven_ build
         [INFO] Started Jetty Server
         [INFO] Starting scanner at interval of 10 seconds.
 	```
-  The application is now hosted and the REST APIs are ready to be consumed. 
+  The application is now hosted on the local JETTY server and the REST APIs are ready to be consumed from port 8080.
+  The API URL is as follows:
+  ```cmd
+  http://<ip-or-localhost>:8080/SGA_Apex/sga/rest/job/<operation>
+  ```
 
 
