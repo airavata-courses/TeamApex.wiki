@@ -33,4 +33,4 @@ When a job is submitted, you will get the job id if successful.
 
 It would also re-direct to a monitoring page, which can be refreshed anytime to get latest updates
 
-![](https://www.dropbox.com/s/8illdircn9uu63o/aftersubmission2.png?dl=0)
+![](https://www.dropbox.com/s/8illdircn9uu63o/aftersubmission2.png?raw=1)
