@@ -19,4 +19,4 @@ http://localhost:8080/SGA_Apex/sga_login.html
 * **username: admin**
 * **password: apex123**
 
-![](https://drive.google.com/file/d/0B2QmxXbl-jRBSXEwT0lpbE5DT1k/view?usp=sharing)
+![](https://drive.google.com/open?id=0B2QmxXbl-jRBSXEwT0lpbE5DT1k)
