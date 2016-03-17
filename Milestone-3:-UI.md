@@ -26,3 +26,11 @@ Once logged in you would be directed to the main page. To submit a GROMACS job f
 Also, Upload the Portable-Input-Binary-File  and Co-ordinate files. These can be downloaded at [GROMACS files](https://iu.app.box.com/GROMMACS)
 
 ![](https://www.dropbox.com/s/gnpr6ec9rgazy49/submit.png?raw=1)
+
+When a job is submitted, you will get the job id if successful.
+
+![](https://www.dropbox.com/s/cgqos75z340vw0r/after_submission.png?raw=1)
+
+It would also re-direct to a monitoring page, which can be refreshed anytime to get latest updates
+
+![](https://www.dropbox.com/s/8illdircn9uu63o/aftersubmission2.png?dl=0)
