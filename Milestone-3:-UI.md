@@ -39,16 +39,16 @@ It would also re-direct to a monitoring page, which can be refreshed anytime to 
 ### Monitor a Job
 Once a job is submitted, it can be monitored by inputting the job id.
 
-https://www.dropbox.com/s/m8zmwjgl531hf5y/monitor.png?raw=1
+![](https://www.dropbox.com/s/m8zmwjgl531hf5y/monitor.png?raw=1)
 
 
 ### Cancel a Job
 A job can be cancelled anytime by feeding in the job id.
 
-![](https://www.dropbox.com/s/1e4k8l0jdm9kchn/cancel.png?dl=0)
+![](https://www.dropbox.com/s/1e4k8l0jdm9kchn/cancel.png?raw=1)
 
 
 ### Downloading output files
 To get the output files like log and error files, give in the job name and click download output
 
-![](https://www.dropbox.com/s/r3ht141qq10lep4/download.png?dl=0)
+![](https://www.dropbox.com/s/r3ht141qq10lep4/download.png?raw=1)
