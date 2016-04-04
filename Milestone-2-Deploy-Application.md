@@ -33,7 +33,7 @@ __Step 2:__ Update the properties file
 	$ cd src/main/resources
 	```
 
-* Update the _config.properties_ file with the following details:
+* Update the _karst_config.properties_ AND/OR _bigred2_config.properties_ file with the following details:
 	
 	__NOTE:__ For Windows, the directory path separator is double-backslash ('\\\\').
 	
