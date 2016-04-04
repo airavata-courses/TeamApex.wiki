@@ -6,6 +6,7 @@ _Team Members:_
 
 ## User Guide
 This milestone extends the functionalities of milestone 3(User Interface) and also stores metadata.
+For more information look at: [Information Management Description](https://github.com/airavata-courses/TeamApex/wiki/Information-Management-Description)
 
 ## Prerequisites
 * A browser like Google Chrome
