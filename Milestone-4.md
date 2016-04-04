@@ -24,8 +24,16 @@ Using your favourite browser, hit the url: [http://localhost:8080/SGA_Apex/sga_l
 ![](https://www.dropbox.com/s/erczfdjoxiyzom6/login.png?raw=1)
 
 #### List job history
+Click on "My Experiments", and you can look at the experiment lists
+
+![](https://www.dropbox.com/s/ycaxegxbwdxdrqp/experiment_before.png?raw=1)
+
+To get details of specific experiments, click on the experiment row.
+
 Click on "Experiments", and you can look at the experiment lists
 ![](https://www.dropbox.com/s/538x48w4bwntwly/experiment_list.png?raw=1)
+
+Note: We have also added support for pagination, sorting and search.
 
 #### Submit GROMACS experiement on Karst/ Big Red II 
 Click on "Experiments", and you can look at the experiment lists
