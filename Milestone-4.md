@@ -12,7 +12,7 @@ This milestone extends the functionalities of milestone 3(User Interface) and al
 * Web Application deployed as per [Application Deploy Guide](https://github.com/airavata-courses/TeamApex/wiki/Milestone-2-Deploy-Application).
 
 ## Functionalities
-For the previous functionalities, please refer to the user milestone 3 user guide.
+For the previous functionalities, please refer to the UI milestone 3 user guide.
 [Milestone 3 UI wiki](https://github.com/airavata-courses/TeamApex/wiki/Milestone-3-User-Interface)
 
 #### Login
@@ -22,3 +22,11 @@ Using your favourite browser, hit the url: [http://localhost:8080/SGA_Apex/sga_l
 * **password: apex123**
 
 ![](https://www.dropbox.com/s/erczfdjoxiyzom6/login.png?raw=1)
+
+#### List job history
+Click on "Experiments", and you can look at the experiment lists
+![](https://www.dropbox.com/s/538x48w4bwntwly/experiment_list.png?raw=1)
+
+#### Submit GROMACS experiement on Karst/ Big Red II 
+Click on "Experiments", and you can look at the experiment lists
+![](https://www.dropbox.com/s/85f914h9hoi647p/bigred2.png?raw=1)
