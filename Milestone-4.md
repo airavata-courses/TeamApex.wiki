@@ -30,11 +30,10 @@ Click on "My Experiments", and you can look at the experiment lists
 
 To get details of specific experiments, click on the experiment row.
 
-Click on "Experiments", and you can look at the experiment lists
 ![](https://www.dropbox.com/s/538x48w4bwntwly/experiment_list.png?raw=1)
 
 Note: We have also added support for pagination, sorting and search.
 
 #### Submit GROMACS experiement on Karst/ Big Red II 
-Click on "Experiments", and you can look at the experiment lists
+
 ![](https://www.dropbox.com/s/85f914h9hoi647p/bigred2.png?raw=1)
