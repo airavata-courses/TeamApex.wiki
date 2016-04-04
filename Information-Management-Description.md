@@ -2,7 +2,7 @@
 
 ![](https://www.dropbox.com/s/8ca7xjyaxk7jsc7/model.png?raw=1)
 
-#### Information Management System
+## Information Management System
 
 When a maven build is run, the database is pre-populated with initial data like users(admin) with roles, machine details, application details- GROMMACS,etc.
 ### User Registration
