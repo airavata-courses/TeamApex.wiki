@@ -1,4 +1,4 @@
-# Team Apex - Remote Job Runner User Interface
+# Team Apex - Milestone 4 User Guide
 _Team Members:_
 * _Gourav Shenoy_
 * _Mangirish Wagle_
