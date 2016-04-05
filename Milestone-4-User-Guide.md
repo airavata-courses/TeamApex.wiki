@@ -16,6 +16,13 @@ For more information look at: [Information Management Description](https://githu
 For the previous functionalities, please refer to the UI milestone 3 user guide.
 [Milestone 3 UI wiki](https://github.com/airavata-courses/TeamApex/wiki/Milestone-3-User-Interface)
 
+#### User Registration
+To login to the gateway, first register a user by entering name and password and clicking on "Register"
+![](https://www.dropbox.com/s/444qjavc6xxwf2n/registerUser.png?raw=1)
+
+If register is successful, it would show the following:
+![](https://www.dropbox.com/s/v34sq5e0bwvybcs/userRegistrationDone.png?raw=1)
+
 #### Login
 Using your favourite browser, hit the url: [http://localhost:8080/SGA_Apex/sga_login.html](SGA APEX login)
 
