@@ -28,7 +28,7 @@ Using your favourite browser, hit the url: [http://localhost:8080/SGA_Apex/sga_l
 
 * **username: admin**
 * **password: apex123**
-* **You can also login using the newly created user credentials
+* **__You can also login using the newly created user credentials__**
 ![](https://www.dropbox.com/s/erczfdjoxiyzom6/login.png?raw=1)
 
 #### List job history
