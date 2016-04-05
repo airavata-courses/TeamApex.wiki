@@ -6,7 +6,7 @@
 
 When a maven build is run, the database is pre-populated with initial data like users(admin) with roles, machine details, application details- GROMMACS,etc.
 ### User Registration
-We have a API for User Registration wherein the user can add a username and password. Once a user is registered, it is stored in the "User" table.
+The main page has a user registration button where the user can add a username and password. Once a user is registered, it is stored in the "User" table.
 
 ### Login
 To login, enter the "username" and "password", which would authenticate against the "user" and "roles" in the database.
