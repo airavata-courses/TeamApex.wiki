@@ -38,8 +38,7 @@ __Step 2:__ Update the properties file
 	__NOTE:__ For Windows, the directory path separator is double-backslash ('\\\\').
 	
 	* loginUser - Username to login to remote machine (Karst).
-	* loginKey - Path to private key file on local machine.
-	* knownHosts - Path to known_hosts file on local machine.
+	* loginKey - Path to private key file on local machine.	
 	* passPhrase - Passphrase for private key file.
 
 * Navigate to _src/main/resources/scripts/karst_ directory and update the _sendemail.properties_ file with following details:
