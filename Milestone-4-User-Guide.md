@@ -28,7 +28,8 @@ Using your favourite browser, hit the url: [http://localhost:8080/SGA_Apex/sga_l
 
 * **username: admin**
 * **password: apex123**
-* **__You can also login using the newly created user credentials__**
+* **_You can also login using the newly created user credentials_**
+
 ![](https://www.dropbox.com/s/erczfdjoxiyzom6/login.png?raw=1)
 
 #### List job history
@@ -43,5 +44,6 @@ To get details of specific experiments, click on the experiment row.
 Note: We have also added support for pagination, sorting and search.
 
 #### Submit GROMACS experiement on Karst/ Big Red II 
+To navigate to the submit jobs page, click on the **_Home_** tab in the header. You can find detailed instructions on job submission in our [Milestone-3 wiki] (https://github.com/airavata-courses/TeamApex/wiki/Milestone-3-User-Interface)
 
 ![](https://www.dropbox.com/s/85f914h9hoi647p/bigred2.png?raw=1)
