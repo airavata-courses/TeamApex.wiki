@@ -15,3 +15,11 @@ A commit to the git repository triggers a travis build which runs a maven build 
 Commit any change to the master/ dev repository. For convenience, we have included a file TryEditDeploy.txt which you may edit and commit. A commit then triggers a travis build.
 
 ![](https://www.dropbox.com/s/1mxrjcu11sz410h/travis-build-success.png?raw=1)
+
+![](https://www.dropbox.com/s/o6cqlspugni420s/aws-codedeploy-inprogress.png?raw=1)
+
+![](https://www.dropbox.com/s/1hcrhy7hw87vzso/deployment-events-success.png?raw=1)
+
+![](https://www.dropbox.com/s/o7vnnci5x2s7g7z/ec2-instance.png?raw=1)
+
+![](https://www.dropbox.com/s/a07cbgei6z4g22e/app-login-after-deploy.png?raw=1)
