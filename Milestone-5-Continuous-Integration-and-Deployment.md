@@ -29,6 +29,6 @@ Following is the snapshot highlighting the EC2 instance used by our application 
 ![](https://www.dropbox.com/s/o7vnnci5x2s7g7z/ec2-instance.png?raw=1)
 
 Once the deployment runs successfully, you may access the application in your web browser by hitting the URL:
-http://<EC2_instance_public_ip>:8080/SGA_Apex
+http://\<EC2_instance_public_ip\>:8080/SGA_Apex
 
 ![](https://www.dropbox.com/s/a07cbgei6z4g22e/app-login-after-deploy.png?raw=1)
