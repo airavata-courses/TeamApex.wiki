@@ -14,4 +14,4 @@ A commit to the git repository triggers a travis build which runs a maven build 
 ## Steps to test continuous deployment
 Commit any change to the master/ dev repository. For convenience, we have included a file TryEditDeploy.txt which you may edit and commit. A commit then triggers a travis build.
 
-![](https://www.dropbox.com/s/3dw9p4nzt3u5gkl/travis-build-success.png?raw=1)
+![](https://www.dropbox.com/s/1mxrjcu11sz410h/travis-build-success.png?raw=1)
