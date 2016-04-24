@@ -4,9 +4,11 @@ _Team Members:_
 * _Mangirish Wagle_
 * _Erika Dsouza_
 
-## User Guide
-This milestone extends the functionalities of milestone 3(User Interface) and also stores metadata.
-For more information look at: [Information Management Description](https://github.com/airavata-courses/TeamApex/wiki/Information-Management-Description)
+## Implementations
+Implemented a fully functional continuous delivery system for the application using travis, AWS CodeDeploy and AWS EC2.
+A commit to the git repository triggers a travis build which runs a maven build and in turn triggers a deployment on AWS by running the CodeDeploy to deploy the Application on EC2 instance.
 
 ## Prerequisites
 * A browser like Google Chrome
+
+## Steps to test continuous deployment
