@@ -1,4 +1,4 @@
-# Team Apex - Milestone 4 User Guide
+# Team Apex - Milestone 5 Continuous Integration and Deployment
 _Team Members:_
 * _Gourav Shenoy_
 * _Mangirish Wagle_
