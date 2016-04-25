@@ -25,6 +25,7 @@ The Science Gateway application is deployed on EC2 instance and you may view the
 ![](https://www.dropbox.com/s/1hcrhy7hw87vzso/deployment-events-success.png?raw=1)
 
 Following is the snapshot highlighting the EC2 instance used by our application (TeamApex-CodeDeploy).
+### Note: The EC2 instance should be in running state for the deployment to run successful.
 
 ![](https://www.dropbox.com/s/o7vnnci5x2s7g7z/ec2-instance.png?raw=1)
 
