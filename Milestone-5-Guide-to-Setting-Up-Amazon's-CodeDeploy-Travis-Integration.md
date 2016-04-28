@@ -12,7 +12,6 @@ This guide provides basic guidelines to setup CodeDeploy service and integrate i
 * An Amazon AWS account
 
 ## Steps to setup CodeDeploy and Travis CI integration
-Commit any change to the master/ dev repository. For convenience, we have included a file TryEditDeploy.txt which you may edit and commit. A commit then triggers a travis build.
 
 __Step 1:__ Create a new user in Amazon IAM for travis.
 
