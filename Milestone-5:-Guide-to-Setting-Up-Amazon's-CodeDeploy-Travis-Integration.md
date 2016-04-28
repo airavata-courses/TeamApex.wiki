@@ -1,4 +1,4 @@
-# Team Apex - Milestone 5 Guide to Setting Up Amazon's CodeDeploy Travis Integration
+# Team Apex - Milestone 5: Guide to Setting Up Amazon's CodeDeploy Travis Integration
 _Team Members:_
 * _Gourav Shenoy_
 * _Mangirish Wagle_
@@ -18,7 +18,7 @@ __Step 1:__ Create a new user in Amazon IAM for travis.
 
 * Log into [Amazon AWS Console] (https://console.aws.amazon.com) using your AWS credentials. After successful authentication, go to the IAM dashboard by clicking on _Identity & Access Management_ from the landing page.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=Dashboard_IAM.jpg?raw=1)
+![](https://www.dropbox.com/s/tcb8zpeazlxhh18/Dashboard_IAM.jpg?raw=1)
 
 * Click on _Users_ from the left hand panel and click on _Create New Users_. Enter the user name as _travis-ci_ and click on _create_. Once the user is created, note the user's __Access Key__ and __Secret Access Key__ as we would need it for further steps.
 
@@ -35,8 +35,7 @@ __Step 2:__ Create a bucket on S3
 
 * Next, click on _Create Bucket_. Give the bucket a name, and select region as __*US Standard*__, and _Create_.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=S3_Create_Bucket.jpg?raw=1)
-
+![](https://www.dropbox.com/s/0ysrf55zpuvam4o/S3_Create_Bucket.jpg?raw=1)
 
 __Step 3:__ Create roles in IAM for CodeDeploy
 
@@ -44,8 +43,7 @@ __Step 3:__ Create roles in IAM for CodeDeploy
 
 * Assign the __*AWSCodeDeployRole*__ policy to __*Apex-CodeDeployRole*__ role. Similarly, assign the __*AmazonEC2RoleforAWSCodeDeploy*__ policy to __*Apex-EC2CodeDeployRole*__ role.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=IAM_Roles.jpg?raw=1)
-
+![](https://www.dropbox.com/s/hekfvlnz2guk25k/IAM_Roles.jpg?raw=1)
 
 __Step 4:__ Create an EC2 instance for CodeDeploy
 
@@ -53,7 +51,7 @@ __Step 4:__ Create an EC2 instance for CodeDeploy
 
 * Select the __*Amazon Linux*__ AMI for the instance, and __*t2.micro*__ instance type. Rest of the parameters keep default. Click on __Review and Launch__
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=EC2_CreateInstance.jpg?raw=1)
+![](https://www.dropbox.com/s/vsv1yk7e9f6pffi/EC2_CreateInstance.jpg?raw=1)
 
 
 __Step 5:__ Install & start CodeDeploy agent on machine
@@ -103,26 +101,26 @@ __Step 6:__ Create a CodeDeploy application & development group.
 
 * Navigate to the _CodeDeploy_ dashboard. From _Services_ dropdown hover over _Developer Tools_ and select _CodeDeploy_.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=CodeDeploy_Select.jpg?raw=1)
+![](https://www.dropbox.com/s/cgpqfbr5ldmdhb8/CodeDeploy_Select.jpg?raw=1)
 
 * Create a new application by clicking on _Create New Application_.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=CodeDeploy_Create.jpg?raw=1)
+![](https://www.dropbox.com/s/7mqh3fqqpnbki2r/CodeDeploy_Create.jpg?raw=1)
 
 * Give an application name say _TestApplication_ & deployment group name _TestApplication_. Add your ec2 instance by selecting the name of the instance in the _Value_ dropdown. For _Service Role ARN_ select __*Apex-CodeDeployRole*__. Click _Create Application_ to save.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=CodeDeploy_New.jpg?raw=1)
+![](https://www.dropbox.com/s/7otsowybl0gimhd/CodeDeploy_New.jpg?raw=1)
 
 
 __Step 7:__ Creating _.travis.yml_ & _appspec.yml_ files.
 
 * Visit your project's travis dashboard. Open up the settings page to create new environment variables.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=Travis_Settings.jpg?raw=1)
+![](https://www.dropbox.com/s/rh9ymjrdhkyhstr/Travis_Settings.jpg?raw=1)
 
 * Create the following environment variables, and provide the values as per your details.
 
-![](https://www.dropbox.com/home/AWS_CodeDeploy?preview=Travis_Env_Variables.jpg?raw=1)
+![](https://www.dropbox.com/s/0nsoiwuq7o0lgaw/Travis_Env_Variables.jpg?raw=1)
 
 * Create a _.travis.yml_ file in your project's github root. The contents of the file can be on our [github page](https://github.com/airavata-courses/TeamApex/blob/dev/.travis.yml).
 
