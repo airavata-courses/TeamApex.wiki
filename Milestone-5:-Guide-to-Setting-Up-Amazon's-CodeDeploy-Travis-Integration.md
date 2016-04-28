@@ -122,13 +122,13 @@ __Step 7:__ Creating _.travis.yml_ & _appspec.yml_ files.
 
 ![](https://www.dropbox.com/s/0nsoiwuq7o0lgaw/Travis_Env_Variables.jpg?raw=1)
 
-* Create a _.travis.yml_ file in your project's github root. The contents of the file can be on our [github page](https://github.com/airavata-courses/TeamApex/blob/dev/.travis.yml).
+* Create a _.travis.yml_ file in your project's github root. The contents of the file can be on our <a href="https://github.com/airavata-courses/TeamApex/blob/dev/.travis.yml" target="_blank">github page</a>.
 
-* Create a _appspec.yml_ file in your project's github root. The contents of the file can be found on our [github page](https://github.com/airavata-courses/TeamApex/blob/dev/appspec.yml)
+* Create a _appspec.yml_ file in your project's github root. The contents of the file can be found on our <a href="https://github.com/airavata-courses/TeamApex/blob/dev/appspec.yml" target="_blank">github page</a>.
 
 
 __Step 8:__ Testing the setup, finally!
 
-* We have a detailed Wiki page that explains how to test the above setup. Visit our wiki on [Testing Continous Integration & Deployment](https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Testing-Continuous-Integration-and-Deployment).
+* We have a detailed Wiki page that explains how to test the above setup. Visit our wiki on <a href="https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Testing-Continuous-Integration-and-Deployment" target="_blank">Testing Continous Integration & Deployment</a>.
 
 __*Congratulations, you have now successfully setup CodeDeploy integration with Travis CI. A github commit will start an automated build in Travis and an automated deployment in Amazon cloud*__
