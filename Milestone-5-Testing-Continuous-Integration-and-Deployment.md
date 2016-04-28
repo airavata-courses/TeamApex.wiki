@@ -1,4 +1,4 @@
-# Team Apex - Milestone 5 Continuous Integration and Deployment
+# Team Apex - Milestone 5 Testing Continuous Integration and Deployment
 _Team Members:_
 * _Gourav Shenoy_
 * _Mangirish Wagle_
