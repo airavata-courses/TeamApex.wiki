@@ -117,7 +117,7 @@ __Step 7:__ Creating _.travis.yml_ & _appspec.yml_ files.
 
 ![](https://www.dropbox.com/s/rh9ymjrdhkyhstr/Travis_Settings.jpg?raw=1)
 
-* Create the following environment variables, and provide the values as per your details.
+* Create the following environment variables, and provide the values as per your details. NOTE: The __AWS_ACCESS_KEY__ and __AWS_SECRET_KEY__ values are the one obtained from creating the __travis-ci__ user. Basically, this __travis-ci__ user will communicate with Amazon to copy the binaries on S3 and start the CodeDeploy process; hence we need to set that user's credentials here in travis environment.
 
 ![](https://www.dropbox.com/s/0nsoiwuq7o0lgaw/Travis_Env_Variables.jpg?raw=1)
 
