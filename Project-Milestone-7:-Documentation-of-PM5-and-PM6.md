@@ -34,3 +34,6 @@ Scripts used by CodeDeploy during deployment lifecycle stages
 * **SGA_Apex_REST_API_WAR/src/main/resources/scripts/before-install.sh** => It installs all pre-requisites for the application to run
 * **SGA_Apex_REST_API_WAR/src/main/resources/scripts/install.sh** => Script used to install the application
 * **SGA_Apex_REST_API_WAR/src/main/resources/scripts/validate-service.sh** => It validates if application is installed successfully
+
+### Team's discussion link
+[Discussion Link](https://github.com/airavata-courses/TeamApex/issues/30)
