@@ -1,4 +1,4 @@
-# Team Apex - Project Milestone 7: Documentation of PM5 and PM6
+# Team Apex - Project Milestone 7
 _Team Members:_
 * _Gourav Shenoy_
 * _Mangirish Wagle_
@@ -26,4 +26,10 @@ Travis CI provides easy integration hooks with Github for performing automated b
 Hit the link to find the step by step process [Setting Up Amazon's CodeDeploy Travis Integration](https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Guide-to-Setting-Up-Amazon's-CodeDeploy-Travis-Integration)
 
 ### List and describe what you needed to change in order to get your Project Milestone 4 code to work with your CI/CD system.
-
+The following files were added:
+* **travis.yml** => Configuration file for github
+* **appspec.yml** => Configuration file for applications code deploy service
+Scripts used by CodeDeploy during deployment lifecycle stages
+* **SGA_Apex_REST_API_WAR/src/main/resources/scripts/before-install.sh** => It installs all pre-requisites for the application to run
+* **SGA_Apex_REST_API_WAR/src/main/resources/scripts/install.sh** => Script used to install the application
+* **SGA_Apex_REST_API_WAR/src/main/resources/scripts/validate-service.sh** => It validates if application is installed successfully
