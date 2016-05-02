@@ -24,3 +24,6 @@ Travis CI provides easy integration hooks with Github for performing automated b
 * It then starts the CodeDeploy deployment process which fetches this ZIP from S3 and installs it on an EC2 machine which we setup.
 
 Hit the link to find the step by step process [Setting Up Amazon's CodeDeploy Travis Integration](https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Guide-to-Setting-Up-Amazon's-CodeDeploy-Travis-Integration)
+
+### List and describe what you needed to change in order to get your Project Milestone 4 code to work with your CI/CD system.
+
