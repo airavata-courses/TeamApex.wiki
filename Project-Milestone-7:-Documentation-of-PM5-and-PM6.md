@@ -29,6 +29,7 @@ Hit the link to find the step by step process [Setting Up Amazon's CodeDeploy Tr
 The following files were added:
 * **travis.yml** => Configuration file for github
 * **appspec.yml** => Configuration file for applications code deploy service
+
 Scripts used by CodeDeploy during deployment lifecycle stages
 * **SGA_Apex_REST_API_WAR/src/main/resources/scripts/before-install.sh** => It installs all pre-requisites for the application to run
 * **SGA_Apex_REST_API_WAR/src/main/resources/scripts/install.sh** => Script used to install the application
