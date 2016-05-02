@@ -1,9 +1,3 @@
-# Team Apex - Project Milestone 7
-_Team Members:_
-* _Gourav Shenoy_
-* _Mangirish Wagle_
-* _Erika Dsouza_
-
 ## Continuous Integration and Delivery
 
 ### What different continuous integration and delivery systems did you evaluate?
