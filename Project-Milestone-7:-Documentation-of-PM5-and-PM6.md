@@ -17,3 +17,10 @@ Travis CI is a hosted, distributed continuous integration service used to build 
 ### Describe how you made your choice
 Travis CI provides easy integration hooks with Github for performing automated build. Travis also has a very easy to use integration for deployment using Amazon's CodeDeploy service. Hence, we decided to use Travis CI and use Amazon's CodeDeploy service for CD.
 
+### Describe how you implemented CI/CD
+* We first need to setup a hook for the github project on https://travis-ci.org/
+* Travis CI would build the project and deploy the application WAR on Amazon cloud via CodeDeploy service.
+* To do so, it first copies the application binaries on Amazon storage (S3) as a ZIP.
+* It then starts the CodeDeploy deployment process which fetches this ZIP from S3 and installs it on an EC2 machine which we setup.
+
+Hit the link to find the step by step process [Setting Up Amazon's CodeDeploy Travis Integration](https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Guide-to-Setting-Up-Amazon's-CodeDeploy-Travis-Integration)
