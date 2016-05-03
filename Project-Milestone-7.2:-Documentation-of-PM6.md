@@ -42,7 +42,7 @@ In this example, if a user requests yourdomain.com/blog, they are forwarded to t
 
 ### Additional microservices to be added
 * Logging microservice
-* Messaging microservice like RabbitMQ
+* Messaging microservice
 
 Challenges faced while adding more microservices are:
 * CI/CD gets convoluted
@@ -71,3 +71,8 @@ Management: the application operation effort increases because there are more ru
 
 [Reference](http://stackoverflow.com/questions/33041733/microservices-vs-monolithic-architecture)
 
+### If you were to build the project again from scratch, what would you do differently?
+* single sign-on
+* Create seperate project modlues for microservices identified
+* Add a high-throughput, distributed, publish-subscribe messaging system like Kafka
+* Implement devops techniques like ansible or chef for configuration management
