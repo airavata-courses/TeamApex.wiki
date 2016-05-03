@@ -6,4 +6,8 @@ Microservices are small, independent processes that communicate with each other 
 
 * **UI Microservice**: All the user interface is deployed in this project. All form validations are first performed at this microservice, so that user inserts correct input. The UI microservice makes REST calls to the API microservice.
 
-* **API Microservice**: This acts like an interceptor between the UI and middleware, which processes input and redirects java calls to the middleware.
+* **API Microservice**: This acts like an interceptor between the UI and middleware, which processes input and makes java calls to the middleware.
+
+* **Middleware Microservice**: This is the heart of the gateway, which intercepts java calls and makes JDBC/ JPA calls and ssh commands to HPC resources to complete the requests.
+
+* **Database Microservice**: This is a separate microservice intercepting calls from the other microservices, and completes the JDBC/ JPA requests by interacting with the sql server on Amazon RDS. 
