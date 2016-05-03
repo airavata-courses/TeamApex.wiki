@@ -22,7 +22,7 @@ The job submission lifecycle is as follows:
 * Next, a record is stored into the database using database microservice which will use the Amazon RDS.
 
 ### Load Balancing
-One way we could have carried out load balancing was using "HAProxy". 
+One way we could have carried out load balancing was using **"HAProxy"** 
 
 HAProxy, which stands for High Availability Proxy, is a popular open source software TCP/HTTP Load Balancer and proxying solution which can be run on Linux, Solaris, and FreeBSD. Its most common use is to improve the performance and reliability of a server environment by distributing the workload across multiple servers (e.g. web, application, database).
 
