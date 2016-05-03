@@ -20,6 +20,8 @@ Following is the snapshot highlighting the EC2 instance used by our application 
 
 Commit any change to the master/ dev repository. For convenience, we have included a file TryEditDeploy.txt which you may edit and commit. A commit then triggers a travis build.
 
+You can view our Travis build running (for milestone-5) <a href="https://travis-ci.org/airavata-courses/TeamApex/branches" target="_blank">here</a>
+
 ![](https://www.dropbox.com/s/1mxrjcu11sz410h/travis-build-success.png?raw=1)
 
 Once the travis build runs successful, it copies the build artifact to AWS S3 storage, and then AWS CodeDeploy application is triggered to run a deployment.
