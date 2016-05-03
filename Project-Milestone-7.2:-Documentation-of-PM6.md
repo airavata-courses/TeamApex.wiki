@@ -13,4 +13,4 @@ Microservices are small, independent processes that communicate with each other 
 * **Database Microservice**: This is a separate microservice intercepting calls from the other microservices, and completes the JDBC/ JPA requests by interacting with the sql server on Amazon RDS. 
 
 ### Lifecycle of a job submission request
-![](https://www.dropbox.com/s/canzwq6lrevolv1/lifecycle%20-%20New%20Page.png?raw=1)
+![](https://www.dropbox.com/s/7u8pih8b8ttv3ab/lc.png?raw=1)
