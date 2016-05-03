@@ -14,3 +14,9 @@ Microservices are small, independent processes that communicate with each other 
 
 ### Lifecycle of a job submission request
 ![](https://www.dropbox.com/s/7u8pih8b8ttv3ab/lc.png?raw=1)
+The job submission lifecycle is as follows:
+* First a user needs to login to use the gateway services. Login is done using the UI microservice. 
+* Next, a user is displayed with a host of actions like submit job, view details, cancel job, etc. When a user selects submit job, it is intercepted as a API call which will use the API microservice.
+* Next, it will SSH to HPC resources and peform pre-requisites like copying resources.
+* Then a job is submitted using Middleware microservices.
+* Next, a record is stored into the database using database microservice which will use the Amazon RDS.
