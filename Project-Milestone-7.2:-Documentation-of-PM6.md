@@ -1,6 +1,13 @@
 ### Microservices Description
 Microservices are small, independent processes that communicate with each other to form complex applications which utilize language-agnostic APIs. These services are small building blocks, highly decoupled and focused on doing a small task, facilitating a modular approach to system-building.
 
+### Breaking of the monolithic structure
+We had a single monolithic middleware application packaged into a single unit, and so segregating it into various microservices allowed it to be easily deployed as independent units. We identified 4 microservices:
+* UI microservice
+* API microservice
+* Database microservice
+* Middleware microservice
+
 ### Microservice Design Implementation
 ![](https://www.dropbox.com/s/fbi10053xrplhh2/microservice_archi.png?raw=1)
 
