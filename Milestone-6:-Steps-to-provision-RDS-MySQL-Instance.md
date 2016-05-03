@@ -1,5 +1,9 @@
 ### Following steps were followed to provision an RDS MySQL Instance in AWS.
 
+Login to AWS Management Console, and select 
+
+![](https://www.dropbox.com/s/12pas56xk3t7er2/rdsinst0.png?raw=1)
+
 ![](https://www.dropbox.com/s/pkdy1th6mxqhbr4/rdsinst1.png?raw=1)
 
 ![](https://www.dropbox.com/s/ppits68xvtmw4up/rdsinst2.png?raw=1)
