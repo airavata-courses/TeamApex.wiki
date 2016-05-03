@@ -11,3 +11,6 @@ Microservices are small, independent processes that communicate with each other 
 * **Middleware Microservice**: This is the heart of the gateway, which intercepts java calls and makes JDBC/ JPA calls and ssh commands to HPC resources to complete the requests.
 
 * **Database Microservice**: This is a separate microservice intercepting calls from the other microservices, and completes the JDBC/ JPA requests by interacting with the sql server on Amazon RDS. 
+
+### Lifecycle of a job submission request
+![](https://www.dropbox.com/s/grw27flmmbp9qyh/lifecycl.pdf?raw=1)
