@@ -1,7 +1,7 @@
 ### Microservices Description
 Microservices are small, independent processes that communicate with each other to form complex applications which utilize language-agnostic APIs. These services are small building blocks, highly decoupled and focused on doing a small task, facilitating a modular approach to system-building.
 
-### Breaking of the monolithic structure
+### Converting monolithic structure into microservices
 We had a single monolithic middleware application packaged into a single unit, and so segregating it into various microservices allowed it to be easily deployed as independent units. We identified 4 microservices:
 * UI microservice
 * API microservice
@@ -39,3 +39,12 @@ Here is a diagram of a simple example of layer 7 load balancing:
 Using application layer load balancer allows the load balancer to forward requests to different backend servers based on the content of the user's request. This mode of load balancing allows you to run multiple web application servers under the same domain and port. 
 
 In this example, if a user requests yourdomain.com/blog, they are forwarded to the blog backend, which is a set of servers that run a blog application. Other requests are forwarded to web-backend, which might be running another application. Both backends use the same database server, in this example.
+
+### Additional microservices to be added
+* Logging microservice
+* Messaging microservice like RabbitMQ
+
+Challenges faced while adding more microservices are:
+* CI/CD gets convoluted
+* handling asyncronous messaging
+* fault-tolerance 
