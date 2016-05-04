@@ -35,3 +35,7 @@ Provide your preferred database Port. The default for MySQL is 3306. Leave the o
 Click 'Launch DB Instance' to launch the DB instance.
 
 ![](https://www.dropbox.com/s/0fp1ibbl6tftx1f/rdsinst8.png?raw=1)
+
+Once the DB instance is up, you may get the connection endpoint for the database from the RDS Dashboard --> Instances page by expanding your instance list item.
+
+![](https://www.dropbox.com/s/anf9n5y8rk69a56/rdsinst9.png?raw=1)
