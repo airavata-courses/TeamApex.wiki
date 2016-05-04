@@ -39,3 +39,15 @@ Click 'Launch DB Instance' to launch the DB instance.
 Once the DB instance is up, you may get the connection endpoint for the database from the RDS Dashboard --> Instances page by expanding your instance list item.
 
 ![](https://www.dropbox.com/s/anf9n5y8rk69a56/rdsinst9.png?raw=1)
+
+Verify that the DB instance has the sufficient inbound network allowance by checking the Security Group rule by hovering on the info (i) icon next to the endpoint. Typically to allow from all networks use the 0.0.0.0/0 rule of the type CIDR/IP - Inbound.
+
+![](https://www.dropbox.com/s/jx6kqe1u6s174u5/rdsinst10.png?raw=1)
+
+You can always modify the rule by first clicking on the security group listed above, select the appropriate box for group and select Actions --> Edit Inbound rules.
+
+![](https://www.dropbox.com/s/g3puq58bmtbqekt/rdsinst11.png?raw=1)
+
+Source may be set to Anywhere => 0.0.0.0/0
+
+![](https://www.dropbox.com/s/oyn8wavc053shhs/rdsinst12.png?raw=1)
