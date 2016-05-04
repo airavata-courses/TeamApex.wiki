@@ -5,7 +5,7 @@
 * Travis build runs a maven build and then calls the Amazon CodeDeploy. Monitor the deployment on AWS using [steps to test CI/ CD](https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Testing-Continuous-Integration-and-Deployment)
 * Add the following host entry in the system host file (Typically /etc/hosts on OSX and Linux and C:\Windows\System32\drivers\etc\hosts on windows.)
 ```cmd
-<<EC2 Instance IP>>   apex-api-host 
+<EC2 Instance IP>   apex-api-host 
 ```
 Example:
 ```cmd
