@@ -20,7 +20,7 @@ Select the DB Instance Class that you prefer. We have selected 'db.t2.medium'.
 
 ![](https://www.dropbox.com/s/88o4ctkyk8kgo96/rdsinst4.png?raw=1)
 
-Provide your preferred DB Instance Identifier, Master Username, Master Password.
+Provide your preferred DB Instance Identifier, Master Username, Master Password and click Next.
 
 ![](https://www.dropbox.com/s/6shegurm2nwnm3e/rdsinst5.png?raw=1)
 
