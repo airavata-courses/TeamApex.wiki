@@ -1,5 +1,5 @@
 ### Following are the steps to setup the Micro- Services.
 
-1) Make sure you have the [Milestone 5 setup](https://github.com/airavata-courses/TeamApex/blob/milestone-5/README-Milestone-5.md) in place.
-2) Trigger a Travis Build and Deployment by making a sample change to TryEditDeploy.txt.
-3) Travis build runs a maven build and then calls the Amazon CodeDeploy. Monitor the deployment on AWS using [steps to test CI/ CD](https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Testing-Continuous-Integration-and-Deployment)
+* Make sure you have the [Milestone 5 setup](https://github.com/airavata-courses/TeamApex/blob/milestone-5/README-Milestone-5.md) in place.
+* Trigger a Travis Build and Deployment by making a sample change to TryEditDeploy.txt.
+* Travis build runs a maven build and then calls the Amazon CodeDeploy. Monitor the deployment on AWS using [steps to test CI/ CD](https://github.com/airavata-courses/TeamApex/wiki/Milestone-5-Testing-Continuous-Integration-and-Deployment)
