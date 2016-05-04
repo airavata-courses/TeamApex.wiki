@@ -13,6 +13,10 @@ Example:
 ```
 * The UI Microservice and the API microservice currently get deployed on the same EC2 instance as two different services running on different ports. UI runs on 8081 and API runs on 8080.
 * Access the application using the following URL in your browser:-
+```cmd
 http://<EC2 Instance IP>:8081/SGA_Apex/
-
+```
+Example:
+```cmd
 http://52.24.40.94:8081/SGA_Apex/
+```
