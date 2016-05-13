@@ -52,6 +52,9 @@ __Step 4:__ Create an EC2 instance for CodeDeploy
 
 ![](https://www.dropbox.com/s/vsv1yk7e9f6pffi/EC2_CreateInstance.jpg?raw=1)
 
+* Assign the IAM role __*Apex-EC2CodeDeployRole*__ to the instance from under the *Configure Instance* tab.
+
+![](https://www.dropbox.com/s/047gbpgq9ou7ikj/EC2_Instance_Assign_Role.jpg?raw=1)
 
 __Step 5:__ Install & start CodeDeploy agent on machine
 
